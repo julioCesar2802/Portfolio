@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Júlio César | Landing Pages & Catálogos Digitais</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --primary: #22c55e;
+      --primary-hover: #16a34a;
+      --accent: #38bdf8;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 0 20px 60px;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    /* Topo / Apresentação */
+    header {
+      padding: 56px 0 36px;
+      text-align: center;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.12);
+      color: var(--accent);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: 2rem;
+      line-height: 1.25;
+      margin-bottom: 14px;
+    }
+
+    header p {
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 540px;
+      margin: 0 auto 28px;
+    }
+
+    .btn-wpp {
+      display: inline-block;
+      background-color: var(--primary);
+      color: #052e16;
+      text-decoration: none;
+      font-weight: 700;
+      padding: 14px 28px;
+      border-radius: 10px;
+      font-size: 1rem;
+      transition: background 0.2s, transform 0.15s;
+    }
+
+    .btn-wpp:hover {
+      background-color: var(--primary-hover);
+      transform: translateY(-2px);
+    }
+
+    /* Seções */
+    section {
+      margin-top: 44px;
+    }
+
+    h2 {
+      font-size: 1.35rem;
+      margin-bottom: 18px;
+      border-left: 4px solid var(--accent);
+      padding-left: 12px;
+    }
+
+    /* Cards de Projetos */
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 600px) {
+      .grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: 12px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .card .tag {
+      font-size: 0.75rem;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 16px;
+    }
+
+    .card a {
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      padding: 8px 14px;
+      border-radius: 8px;
+      text-align: center;
+      transition: background 0.2s;
+    }
+
+    .card a:hover {
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    /* Passos */
+    .steps {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .step {
+      background: var(--card);
+      padding: 16px 20px;
+      border-radius: 10px;
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }
+
+    .step-num {
+      background: rgba(56, 189, 248, 0.15);
+      color: var(--accent);
+      font-weight: 800;
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .step strong {
+      display: block;
+      margin-bottom: 2px;
+    }
+
+    .step span {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    /* Rodapé / CTA final */
+    footer {
+      margin-top: 56px;
+      text-align: center;
+      padding: 32px 20px;
+      background: var(--card);
+      border-radius: 14px;
+    }
+
+    footer p {
+      color: var(--muted);
+      margin: 8px 0 20px;
+      font-size: 0.95rem;
+    }
+
+    .social-links {
+      margin-top: 20px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .social-links a {
+      color: var(--accent);
+      text-decoration: none;
+      margin: 0 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="badge">Desenvolvimento Web Mobile-First</span>
+      <h1>Páginas rápidas e catálogos digitais para você vender mais no WhatsApp</h1>
+      <p>
+        Ajudo pequenos negócios e empreendedores iniciantes a saírem do improviso com
+        links na bio profissionais, cardápios e landing pages feitas para abrir rápido no celular.
+      </p>
+      <a
+        class="btn-wpp"
+        href="https://wa.me/5584999999999?text=Oi%20J%C3%BAlio!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20saber%20sobre%20uma%20p%C3%A1gina%20ou%20cat%C3%A1logo%20digital."
+        target="_blank"
+      >
+        Pedir orçamento no WhatsApp
+      </a>
+    </header>
+
+    <section>
+      <h2>Projetos em Destaque</h2>
+      <div class="grid">
+        <div class="card">
+          <div>
+            <div class="tag">Catálogo / Cardápio</div>
+            <h3>Açaíteria & Delivery</h3>
+            <p>
+              Cardápio interativo com escolha de adicionais, endereço de entrega e
+              cálculo de troco enviado direto para o WhatsApp.
+            </p>
+          </div>
+          <!-- Troque o # pelo link do seu GitHub Pages / Vercel -->
+          <a href="#" target="_blank">Ver demonstração</a>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="tag">Landing Page Local</div>
+            <h3>Barbearia / Serviço Local</h3>
+            <p>
+              Página de apresentação com serviços, preços, localização e botão rápido
+              de agendamento. (Em breve)
+            </p>
+          </div>
+          <a href="#" target="_blank">Em construção</a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Como funciona</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <div>
+            <strong>Você me envia o material</strong>
+            <span>Suas fotos, logo, preços, endereço e o número do WhatsApp de atendimento.</span>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div>
+            <strong>Eu monto e te envio para aprovar</strong>
+            <span>Em poucos dias você recebe o link funcionando para testar direto no seu celular.</span>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div>
+            <strong>Página no ar</strong>
+            <span>Tudo pronto para colocar na bio do Instagram e começar a receber pedidos organizados.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <h3>Pronto para profissionalizar o seu negócio?</h3>
+      <p>Me chama no WhatsApp sem compromisso e te mostro um modelo ideal para a sua área.</p>
+      <a
+        class="btn-wpp"
+        href="https://wa.me/5584999999999?text=Oi%20J%C3%BAlio!%20Quero%20conversar%20sobre%20uma%20p%C3%A1gina%20para%20o%20meu%20neg%C3%B3cio."
+        target="_blank"
+      >
+        Chamar no WhatsApp
+      </a>
+      <div class="social-links">
+        <a href="https://github.com/julioCesar2802" target="_blank">GitHub</a> •
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
