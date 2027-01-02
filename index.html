@@ -3,310 +3,650 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Júlio César | Landing Pages & Catálogos Digitais</title>
-  <style>
-    :root {
-      --bg: #0f172a;
-      --card: #1e293b;
-      --text: #f8fafc;
-      --muted: #94a3b8;
-      --primary: #22c55e;
-      --primary-hover: #16a34a;
-      --accent: #38bdf8;
-    }
+  <title>Júlio César Duarte | Desenvolvimento de Landing Pages & Catálogos Digitais</title>
+  <meta name="description" content="Portfólio de Júlio César Duarte — Desenvolvedor Web (ADS - IFRN Central Natal). Criação de Landing Pages de alta conversão e Catálogos Interativos para pequenas empresas venderem mais no WhatsApp e Google." />
+  <meta name="keywords" content="Desenvolvedor Web Natal RN, Criar Landing Page, Catálogo Digital WhatsApp, Cardápio Online, Júlio César Duarte, IFRN ADS" />
+  <meta name="theme-color" content="#070b14" />
 
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
-    }
+  <!-- Open Graph -->
+  <meta property="og:title" content="Júlio César Duarte | Sites, Landing Pages & Catálogos que Vendem" />
+  <meta property="og:description" content="Transforme o link da bio e o Google da sua empresa em agendamentos e pedidos organizados no WhatsApp. Veja projetos reais ao vivo!" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
 
-    body {
-      background-color: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-      padding: 0 20px 60px;
-    }
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
 
-    .container {
-      max-width: 720px;
-      margin: 0 auto;
-    }
+  <link rel="stylesheet" href="styles.css" />
 
-    /* Topo / Apresentação */
-    header {
-      padding: 56px 0 36px;
-      text-align: center;
-    }
-
-    .badge {
-      display: inline-block;
-      background: rgba(56, 189, 248, 0.12);
-      color: var(--accent);
-      padding: 6px 14px;
-      border-radius: 999px;
-      font-size: 0.85rem;
-      font-weight: 600;
-      margin-bottom: 16px;
-    }
-
-    h1 {
-      font-size: 2rem;
-      line-height: 1.25;
-      margin-bottom: 14px;
-    }
-
-    header p {
-      color: var(--muted);
-      font-size: 1.05rem;
-      max-width: 540px;
-      margin: 0 auto 28px;
-    }
-
-    .btn-wpp {
-      display: inline-block;
-      background-color: var(--primary);
-      color: #052e16;
-      text-decoration: none;
-      font-weight: 700;
-      padding: 14px 28px;
-      border-radius: 10px;
-      font-size: 1rem;
-      transition: background 0.2s, transform 0.15s;
-    }
-
-    .btn-wpp:hover {
-      background-color: var(--primary-hover);
-      transform: translateY(-2px);
-    }
-
-    /* Seções */
-    section {
-      margin-top: 44px;
-    }
-
-    h2 {
-      font-size: 1.35rem;
-      margin-bottom: 18px;
-      border-left: 4px solid var(--accent);
-      padding-left: 12px;
-    }
-
-    /* Cards de Projetos */
-    .grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 16px;
-    }
-
-    @media (min-width: 600px) {
-      .grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-    }
-
-    .card {
-      background: var(--card);
-      border: 1px solid rgba(255, 255, 255, 0.06);
-      border-radius: 12px;
-      padding: 20px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-
-    .card .tag {
-      font-size: 0.75rem;
-      color: var(--accent);
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      font-weight: 700;
-      margin-bottom: 6px;
-    }
-
-    .card h3 {
-      font-size: 1.15rem;
-      margin-bottom: 8px;
-    }
-
-    .card p {
-      color: var(--muted);
-      font-size: 0.92rem;
-      margin-bottom: 16px;
-    }
-
-    .card a {
-      color: var(--text);
-      text-decoration: none;
-      font-size: 0.9rem;
-      font-weight: 600;
-      border: 1px solid rgba(255, 255, 255, 0.18);
-      padding: 8px 14px;
-      border-radius: 8px;
-      text-align: center;
-      transition: background 0.2s;
-    }
-
-    .card a:hover {
-      background: rgba(255, 255, 255, 0.08);
-    }
-
-    /* Passos */
-    .steps {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-
-    .step {
-      background: var(--card);
-      padding: 16px 20px;
-      border-radius: 10px;
-      display: flex;
-      gap: 14px;
-      align-items: flex-start;
-    }
-
-    .step-num {
-      background: rgba(56, 189, 248, 0.15);
-      color: var(--accent);
-      font-weight: 800;
-      width: 30px;
-      height: 30px;
-      border-radius: 8px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
-
-    .step strong {
-      display: block;
-      margin-bottom: 2px;
-    }
-
-    .step span {
-      color: var(--muted);
-      font-size: 0.9rem;
-    }
-
-    /* Rodapé / CTA final */
-    footer {
-      margin-top: 56px;
-      text-align: center;
-      padding: 32px 20px;
-      background: var(--card);
-      border-radius: 14px;
-    }
-
-    footer p {
-      color: var(--muted);
-      margin: 8px 0 20px;
-      font-size: 0.95rem;
-    }
-
-    .social-links {
-      margin-top: 20px;
-      font-size: 0.9rem;
-      color: var(--muted);
-    }
-
-    .social-links a {
-      color: var(--accent);
-      text-decoration: none;
-      margin: 0 8px;
-    }
-  </style>
+  <!-- Structured Data: Person / ProfessionalService -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Júlio César Duarte de Moura",
+    "jobTitle": "Desenvolvedor Web — Landing Pages & Catálogos Digitais",
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "IFRN - Instituto Federal do Rio Grande do Norte (Campus Natal-Central)"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Natal",
+      "addressRegion": "RN",
+      "addressCountry": "BR"
+    },
+    "email": "mailto:juliocesarduarte2021@gmail.com",
+    "telephone": "+55-84-99704-9356",
+    "url": "https://juliocesar2802.github.io/Portfolio/",
+    "sameAs": [
+      "https://github.com/julioCesar2802"
+    ]
+  }
+  </script>
 </head>
 <body>
-  <div class="container">
-    <header>
-      <span class="badge">Desenvolvimento Web Mobile-First</span>
-      <h1>Páginas rápidas e catálogos digitais para você vender mais no WhatsApp</h1>
-      <p>
-        Ajudo pequenos negócios e empreendedores iniciantes a saírem do improviso com
-        links na bio profissionais, cardápios e landing pages feitas para abrir rápido no celular.
-      </p>
-      <a
-        class="btn-wpp"
-        href="https://wa.me/5584997049356?text=Oi%20J%C3%BAlio!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20saber%20sobre%20uma%20p%C3%A1gina%20ou%20cat%C3%A1logo%20digital."
-        target="_blank"
-      >
-        Pedir orçamento no WhatsApp
-      </a>
-    </header>
-
-    <section>
-      <h2>Projetos em Destaque</h2>
-      <div class="grid">
-        <div class="card">
-          <div>
-            <div class="tag">Catálogo / Cardápio</div>
-            <h3>Açaí da Praia</h3>
-            <p>
-              Cardápio interativo com escolha de tamanho, acompanhamentos grátis,
-              adicionais pagos, cálculo automático e pedido enviado direto para o WhatsApp.
-            </p>
-          </div>
-          <a href="https://juliocesar2802.github.io/Acai_da_Praia/" target="_blank">Ver demonstração</a>
-        </div>
-
-        <div class="card">
-          <div>
-            <div class="tag">Landing Page Local</div>
-            <h3>Barbearia Dom Severino</h3>
-            <p>
-              Landing page completa com tabela de serviços e preços, avaliações de
-              clientes, horários e botão de agendamento direto no WhatsApp.
-            </p>
-          </div>
-          <a href="https://juliocesar2802.github.io/Barbearia_Dom_Severino/" target="_blank">Ver demonstração</a>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <h2>Como funciona</h2>
-      <div class="steps">
-        <div class="step">
-          <div class="step-num">1</div>
-          <div>
-            <strong>Você me envia o material</strong>
-            <span>Suas fotos, logo, preços, endereço e o número do WhatsApp de atendimento.</span>
-          </div>
-        </div>
-        <div class="step">
-          <div class="step-num">2</div>
-          <div>
-            <strong>Eu monto e te envio para aprovar</strong>
-            <span>Em poucos dias você recebe o link funcionando para testar direto no seu celular.</span>
-          </div>
-        </div>
-        <div class="step">
-          <div class="step-num">3</div>
-          <div>
-            <strong>Página no ar</strong>
-            <span>Tudo pronto para colocar na bio do Instagram e começar a receber pedidos organizados.</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <footer>
-      <h3>Pronto para profissionalizar o seu negócio?</h3>
-      <p>Me chama no WhatsApp sem compromisso e te mostro um modelo ideal para a sua área.</p>
-      <a
-        class="btn-wpp"
-        href="https://wa.me/5584997049356?text=Oi%20J%C3%BAlio!%20Quero%20conversar%20sobre%20uma%20p%C3%A1gina%20para%20o%20meu%20neg%C3%B3cio."
-        target="_blank"
-      >
-        Chamar no WhatsApp
-      </a>
-      <div class="social-links">
-        <a href="https://github.com/julioCesar2802" target="_blank">GitHub</a>
-      </div>
-    </footer>
+  <!-- Ambient Grid & Glows -->
+  <div class="ambient-canvas" aria-hidden="true">
+    <div class="glow glow-cyan"></div>
+    <div class="glow glow-emerald"></div>
   </div>
+
+  <!-- HEADER -->
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="Júlio César Duarte">
+        <span class="brand-monogram">JC</span>
+        <div class="brand-meta">
+          <strong>Júlio César Duarte</strong>
+          <span>Web & Conversão · Natal/RN</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="#solucoes" class="nav-link">Soluções</a>
+        <a href="#projetos" class="nav-link">Projetos Reais</a>
+        <a href="#sobre" class="nav-link">Sobre & Habilidades</a>
+        <a href="#processo" class="nav-link">Como Funciona</a>
+        <a href="#orcamento" class="nav-link">Orçamento</a>
+      </nav>
+
+      <div class="header-cta">
+        <a
+          href="https://wa.me/5584997049356?text=Ol%C3%A1%20J%C3%BAlio!%20Vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar%20sobre%20um%20site%20ou%20cat%C3%A1logo%20para%20minha%20empresa."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary btn-sm"
+        >
+          <span>Falar no WhatsApp</span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <nav class="mobile-nav">
+        <a href="#solucoes" class="mobile-link">O Que Eu Desenvolvo</a>
+        <a href="#projetos" class="mobile-link">Projetos Reais ao Vivo</a>
+        <a href="#sobre" class="mobile-link">Formação (IFRN) & Habilidades</a>
+        <a href="#processo" class="mobile-link">Como Funciona</a>
+        <a href="#orcamento" class="mobile-link">Simular Orçamento</a>
+        <a
+          href="https://wa.me/5584997049356?text=Ol%C3%A1%20J%C3%BAlio!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20um%20or%C3%A7amento."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary btn-block"
+        >
+          Chamar no WhatsApp
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="availability-pill">
+            <span class="pulse-dot"></span>
+            <span>Agenda aberta para novos projetos · Natal/RN & Todo o Brasil</span>
+          </div>
+
+          <h1 class="hero-title">
+            Landing Pages e Catálogos Digitais feitos para <span class="text-gradient">pequenas empresas venderem mais.</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Tire o seu negócio do improviso no Instagram. Desenvolvo páginas rápidas, modernas e pensadas para o celular que transformam visitantes em <strong>pedidos organizados no WhatsApp, agendamentos e clientes presenciais</strong>.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projetos" class="btn btn-primary btn-lg">
+              <span>Ver Projetos Reais ao Vivo</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
+            </a>
+            <a href="#orcamento" class="btn btn-outline btn-lg">
+              Simular Projeto para Minha Empresa
+            </a>
+          </div>
+
+          <div class="hero-credentials">
+            <div class="cred-item">
+              <strong>ADS · IFRN Central</strong>
+              <span>Formação Tecnológica Federal</span>
+            </div>
+            <div class="cred-sep"></div>
+            <div class="cred-item">
+              <strong>100% Mobile-First</strong>
+              <span>Carregamento instantâneo no 4G/5G</span>
+            </div>
+            <div class="cred-sep"></div>
+            <div class="cred-item">
+              <strong>Foco Comercial Real</strong>
+              <span>Vivência prática em delivery & varejo</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual Stack Card -->
+        <div class="hero-showcase reveal">
+          <div class="executive-card">
+            <div class="exec-header">
+              <div class="exec-avatar">JC</div>
+              <div>
+                <h2>Júlio César Duarte</h2>
+                <p>Desenvolvedor de Sistemas & Soluções Web Comerciais</p>
+              </div>
+            </div>
+
+            <div class="exec-highlights">
+              <div class="exec-row">
+                <span class="exec-icon">🎓</span>
+                <div>
+                  <strong>Análise e Desenvolvimento de Sistemas</strong>
+                  <span>IFRN — Campus Natal-Central</span>
+                </div>
+              </div>
+              <div class="exec-row">
+                <span class="exec-icon">⚡</span>
+                <div>
+                  <strong>Especialista em Negócios Locais</strong>
+                  <span>Barbearias, Açaiterias, Delivery, Lojas & Serviços</span>
+                </div>
+              </div>
+              <div class="exec-row">
+                <span class="exec-icon">🛠️</span>
+                <div>
+                  <strong> Engenharia de Software & IA</strong>
+                  <span>HTML5, CSS3, JS, Python/Django, PostgreSQL & Git</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="exec-preview-mini">
+              <span class="mini-label">ÚLTIMOS PROJETOS ENTREGUES</span>
+              <div class="mini-projects-row">
+                <a href="#case-witts" class="mini-proj">
+                  <span class="dot-emerald"></span>
+                  <div>
+                    <strong>Barbearia Witt’s</strong>
+                    <span>Landing Page + Assinatura</span>
+                  </div>
+                </a>
+                <a href="#case-acai" class="mini-proj">
+                  <span class="dot-lime"></span>
+                  <div>
+                    <strong>Açaí Prime</strong>
+                    <span>Landing + Montador WhatsApp</span>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOLUTIONS FOR SMALL BUSINESSES -->
+    <section class="section section-surface" id="solucoes">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">COMO AJUDO SUA EMPRESA A CRESCER</span>
+          <h2 class="section-title">Soluções sob medida para o jeito que o seu cliente compra</h2>
+          <p class="section-desc">
+            Não entrego apenas “um site bonito”. Analiso o modelo de atendimento do seu negócio para construir a ferramenta certa de vendas:
+          </p>
+        </div>
+
+        <div class="solutions-grid">
+          <article class="solution-card reveal">
+            <div class="sol-icon">🎯</div>
+            <h3>Landing Pages de Alta Conversão</h3>
+            <p>
+              Ideal para <strong>barbearias, clínicas, estúdios e prestadores de serviço</strong>. Destaca sua autoridade, avaliações do Google, diferenciais, localização e direciona o cliente direto para o agendamento ou WhatsApp.
+            </p>
+            <ul class="sol-list">
+              <li>Identidade visual fiel ao seu espaço físico</li>
+              <li>Indicador automático de <em>Aberto / Fechado Agora</em></li>
+              <li>SEO Local para ser encontrado no Google</li>
+            </ul>
+          </article>
+
+          <article class="solution-card sol-featured reveal">
+            <div class="sol-badge">Campeão para Delivery</div>
+            <div class="sol-icon">📱</div>
+            <h3>Catálogos & Cardápios Interativos</h3>
+            <p>
+              Ideal para <strong>açaiterias, hamburguerias, confeitarias e lojas</strong>. Seu cliente escolhe tamanhos, sabores e adicionais na tela e envia o pedido <strong>100% organizado</strong> para o seu WhatsApp — sem confusão e sem taxas por pedido.
+            </p>
+            <ul class="sol-list">
+              <li>Montador interativo passo a passo</li>
+              <li>Mensagem formatada pronta para a produção</li>
+              <li>Menos tempo perdido respondendo perguntas básicas</li>
+            </ul>
+          </article>
+
+          <article class="solution-card reveal">
+            <div class="sol-icon">🚀</div>
+            <h3>Sistemas Web & Evolução Contínua</h3>
+            <p>
+              Com base técnica em <strong>Python, Django e PostgreSQL</strong> pelo IFRN, ofereço segurança técnica para que sua presença digital comece enxuta hoje e possa evoluir para sistemas personalizados conforme sua empresa cresce.
+            </p>
+            <ul class="sol-list">
+              <li>Código limpo, rápido e seguro (HTTPS)</li>
+              <li>Link profissional para a Bio do Instagram</li>
+              <li>Suporte próximo e comunicação sem “tecniquês”</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED REAL PROJECTS (BARBEARIA WITT'S & AÇAÍ PRIME) -->
+    <section class="section" id="projetos">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">PORTFÓLIO COMERCIAL · DEMONSTRAÇÕES REAIS</span>
+          <h2 class="section-title">Veja na prática o padrão que posso criar para o seu negócio</h2>
+          <p class="section-desc">
+            Clique em <strong>“Testar Projeto ao Vivo”</strong> para navegar pelas páginas reais desenvolvidas com foco em velocidade, identidade visual autêntica e conversão no celular.
+          </p>
+        </div>
+
+        <div class="cases-stack">
+          <!-- CASE 1: BARBEARIA WITT'S -->
+          <article class="case-card reveal" id="case-witts">
+            <div class="case-visual theme-witts">
+              <div class="browser-mockup">
+                <div class="browser-bar">
+                  <div class="dots"><span></span><span></span><span></span></div>
+                  <div class="url-pill">barbearia-witts · capim macio</div>
+                </div>
+                <div class="mockup-body">
+                  <div class="mockup-copy">
+                    <span class="m-badge">★★★★★ 5.0 (549+ avaliações)</span>
+                    <h4>Barbearia Witt’s — Sua Melhor Versão, Sempre em Dia.</h4>
+                    <p>Clube de Assinatura + Agendamento BestBarbers</p>
+                  </div>
+                  <div class="mockup-photos">
+                    <img src="assets/images/witts-barba.jpg" alt="Atendimento de barba na Barbearia Witt's" loading="lazy" />
+                    <img src="assets/images/witts-interior.jpg" alt="Interior moderno com LED geométrico da Barbearia Witt's" loading="lazy" />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="case-info">
+              <div class="case-tags">
+                <span class="tag-pill tag-emerald">Landing Page de Alta Conversão</span>
+                <span class="tag-pill">Negócio Local · Natal/RN</span>
+              </div>
+
+              <h3>Barbearia Witt’s — Unidade Capim Macio</h3>
+
+              <p class="case-summary">
+                Desenvolvimento de Landing Page premium alinhada à arquitetura real da barbearia (preto fosco, contraste branco, verde-esmeralda e linhas geométricas inspiradas nos LEDs do salão). Projetada para destacar a prova social máxima (nota 5.0 com +549 avaliações) e converter visitantes em <strong>assinantes mensais recorrentes</strong> ou agendamentos avulsos.
+              </p>
+
+              <div class="case-features-grid">
+                <div class="cf-item">
+                  <strong>✓ Simulador de Assinatura</strong>
+                  <span>Compara frequência mensal e mostra a vantagem do clube recorrente.</span>
+                </div>
+                <div class="cf-item">
+                  <strong>✓ Status Ao Vivo (Natal/RN)</strong>
+                  <span>Detecta automaticamente se a loja está aberta ou fechada no momento.</span>
+                </div>
+                <div class="cf-item">
+                  <strong>✓ SEO Local Estruturado</strong>
+                  <span>Dados <code>Schema.org</code> otimizados para buscas locais no Google.</span>
+                </div>
+                <div class="cf-item">
+                  <strong>✓ Mapa Vetorial & BestBarbers</strong>
+                  <span>Rotas diretas via Google Maps/Waze e CTA integrado ao app oficial.</span>
+                </div>
+              </div>
+
+              <div class="case-actions">
+                <a
+                  href="https://juliocesar2802.github.io/Barbearia_Witts/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary"
+                >
+                  <span>Testar Projeto ao Vivo</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+                <a
+                  href="https://github.com/julioCesar2802/Barbearia_Witts"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-outline"
+                >
+                  Ver Código no GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- CASE 2: AÇAÍ PRIME -->
+          <article class="case-card case-reverse reveal" id="case-acai">
+            <div class="case-visual theme-acai">
+              <div class="browser-mockup">
+                <div class="browser-bar">
+                  <div class="dots"><span></span><span></span><span></span></div>
+                  <div class="url-pill">acai-prime · ponta negra</div>
+                </div>
+                <div class="mockup-body">
+                  <div class="mockup-copy">
+                    <span class="m-badge m-badge-lime">Loja · Drive-Through · Delivery</span>
+                    <h4>Açaí Prime | Ponta Negra — Landing Page + Montador</h4>
+                    <p>Catálogo filtrável + Copo em camadas direto no WhatsApp</p>
+                  </div>
+                  <div class="mockup-photos">
+                    <img src="assets/images/acai-prime-hero.jpg" alt="Preparo artesanal em camadas do Açaí Prime" loading="lazy" />
+                    <img src="assets/images/acai-prime-pote.jpg" alt="Pote personalizado Açaí Prime com acompanhamentos" loading="lazy" />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="case-info">
+              <div class="case-tags">
+                <span class="tag-pill tag-lime">Híbrido: Landing Page + Catálogo Interativo</span>
+                <span class="tag-pill">Foodservice & Delivery</span>
+              </div>
+
+              <h3>Açaí Prime | Unidade Ponta Negra (Nordestão)</h3>
+
+              <p class="case-summary">
+                Para atender simultaneamente clientes presenciais no Nordestão Roberto Freire, Drive-Through e Delivery, foi criada uma <strong>arquitetura híbrida</strong>: topo de alto impacto visual para despertar desejo imediato + <strong>Catálogo Digital e Montador Interativo (“Monte Seu Açaí”)</strong> conectado direto ao WhatsApp da loja.
+              </p>
+
+              <div class="case-features-grid">
+                <div class="cf-item">
+                  <strong>✓ Montador Visual em 4 Passos</strong>
+                  <span>Escolha de tamanho, modalidade, cremes da vitrine, adicionais e caldas.</span>
+                </div>
+                <div class="cf-item">
+                  <strong>✓ Copo Ilustrado em Tempo Real</strong>
+                  <span>As camadas do copo mudam de cor conforme os cremes selecionados.</span>
+                </div>
+                <div class="cf-item">
+                  <strong>✓ Pedido Formatado no WhatsApp</strong>
+                  <span>Gera a mensagem pronta e organizada com 1 clique, reduzindo erros.</span>
+                </div>
+                <div class="cf-item">
+                  <strong>✓ Filtro Rápido de Sabores</strong>
+                  <span>Abas interativas para Sugestões da Casa, Cremes Artesanais e Toppings.</span>
+                </div>
+              </div>
+
+              <div class="case-actions">
+                <a
+                  href="https://juliocesar2802.github.io/Acai_Prime/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary"
+                >
+                  <span>Testar Projeto ao Vivo</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+                <a
+                  href="https://github.com/julioCesar2802/Acai_Prime"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-outline"
+                >
+                  Ver Código no GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT, CREDENTIALS & SKILLS (TRUST BUILDER FROM CV) -->
+    <section class="section section-surface" id="sobre">
+      <div class="container about-grid">
+        <div class="about-story reveal">
+          <span class="section-tag">QUEM VAI CUIDAR DO SEU PROJETO</span>
+          <h2 class="section-title">Base técnica do IFRN + vivência real na rotina do comércio e delivery</h2>
+          <p>
+            Prazer, sou <strong>Júlio César Duarte de Moura</strong>, desenvolvedor web em Natal/RN e graduando em <strong>Análise e Desenvolvimento de Sistemas pelo IFRN (Campus Natal-Central)</strong>.
+          </p>
+          <p>
+            Diferente de quem só conhece teoria, eu vivi por anos o dia a dia real de <strong>pedidos online, separação de mercadorias, atendimento ágil e logística de delivery</strong> atuando diretamente no varejo e no ramo de açaiterias em Natal.
+          </p>
+          <p>
+            Essa experiência prática me permite enxergar exatamente onde pequenas empresas perdem vendas no celular — criando páginas diretas ao ponto, fáceis para o seu cliente usar e organizadas para a sua equipe atender rápido.
+          </p>
+
+          <!-- Academic & Certification Timeline -->
+          <div class="credentials-list">
+            <div class="cred-card">
+              <span class="cred-year">IFRN Central · Em andamento</span>
+              <strong>Tecnólogo em Análise e Desenvolvimento de Sistemas</strong>
+              <p>Instituto Federal do Rio Grande do Norte — Engenharia de software, banco de dados, arquitetura web e algoritmos.</p>
+            </div>
+            <div class="cred-card">
+              <span class="cred-year">Fundação Bradesco</span>
+              <strong>Comunicação Estratégica e Adoção Inteligente de IA</strong>
+              <p>Uso estratégico de Inteligência Artificial e engenharia de prompt para acelerar entregas e elevar a qualidade visual e textual.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skills & Tech Stack Matrix -->
+        <div class="skills-panel reveal">
+          <div class="skill-box">
+            <h3>Front-End & Conversão Comercial</h3>
+            <p>Tecnologias para criar páginas rápidas, responsivas e persuasivas:</p>
+            <div class="skill-tags">
+              <span>HTML5 Semântico</span>
+              <span>CSS3 Moderno & Flexbox/Grid</span>
+              <span>Design Mobile-First</span>
+              <span>JavaScript (ES6+)</span>
+              <span>Automação de Pedidos p/ WhatsApp</span>
+              <span>SEO Local (Schema.org)</span>
+              <span>UI/UX Focado em Vendas</span>
+            </div>
+          </div>
+
+          <div class="skill-box">
+            <h3>Back-End, Banco de Dados & Ferramentas</h3>
+            <p>Base sólida de programação para projetos escaláveis e seguros:</p>
+            <div class="skill-tags">
+              <span>Python</span>
+              <span>Django Framework</span>
+              <span>PostgreSQL</span>
+              <span>Git & GitHub</span>
+              <span>GitHub Pages / Deploy SSL</span>
+              <span>Produtividade com IA</span>
+            </div>
+          </div>
+
+          <div class="skill-box">
+            <h3>Compromisso Profissional com o Cliente</h3>
+            <div class="soft-grid">
+              <div class="soft-item">✓ Comunicação clara e rápida</div>
+              <div class="soft-item">✓ Foco em resolver problemas reais</div>
+              <div class="soft-item">✓ Proatividade nas sugestões</div>
+              <div class="soft-item">✓ Adaptação à realidade do seu negócio</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS (3 SIMPLE STEPS FOR SMALL BUSINESS OWNERS) -->
+    <section class="section" id="processo">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">PROCESSO SIMPLES E SEM DOR DE CABEÇA</span>
+          <h2 class="section-title">Do primeiro contato à página vendendo em 3 passos</h2>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-step reveal">
+            <div class="p-number">01</div>
+            <h3>Entendimento & Material</h3>
+            <p>Você me conta no WhatsApp como funciona seu atendimento hoje e envia suas fotos, logo, endereço, horários e itens/serviços.</p>
+          </div>
+
+          <div class="process-step reveal">
+            <div class="p-number">02</div>
+            <h3>Criação & Aprovação no Celular</h3>
+            <p>Desenvolvo um projeto exclusivo com a identidade da sua marca e te envio um link de teste para você validar cada detalhe no próprio celular.</p>
+          </div>
+
+          <div class="process-step reveal">
+            <div class="p-number">03</div>
+            <h3>Publicação & Suporte</h3>
+            <p>Coloco sua página no ar com link seguro, pronta para a bio do Instagram, Google Meu Negócio e anúncios, com orientação completa de uso.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE QUOTE SIMULATOR ("MONTE SUA PROPOSTA") -->
+    <section class="section section-surface" id="orcamento">
+      <div class="container">
+        <div class="quote-box reveal">
+          <div class="quote-left">
+            <span class="section-tag">ORÇAMENTO RÁPIDO E SEM COMPROMISSO</span>
+            <h2>Vamos criar um projeto desse nível para a sua empresa?</h2>
+            <p>
+              Selecione abaixo o perfil do seu negócio e me chame no WhatsApp. Já vou receber sua mensagem sabendo exatamente como te ajudar:
+            </p>
+
+            <div class="quote-selector">
+              <label class="q-label">1. Qual é o ramo da sua empresa?</label>
+              <div class="q-chips" id="bizSegment">
+                <button type="button" class="q-chip active" data-val="Barbearia / Estética">💈 Barbearia / Estética</button>
+                <button type="button" class="q-chip" data-val="Açaiteria / Lanchonete / Delivery">🍨 Açaiteria / Delivery</button>
+                <button type="button" class="q-chip" data-val="Loja / Comércio Local">🛍️ Loja / Comércio</button>
+                <button type="button" class="q-chip" data-val="Clínica / Prestador de Serviço">💼 Serviços / Clínica</button>
+              </div>
+
+              <label class="q-label">2. O que você busca agora?</label>
+              <div class="q-chips" id="bizGoal">
+                <button type="button" class="q-chip active" data-val="Landing Page Profissional">🎯 Landing Page</button>
+                <button type="button" class="q-chip" data-val="Catálogo Interativo com Pedido no WhatsApp">📱 Catálogo Interativo</button>
+                <button type="button" class="q-chip" data-val="Híbrido (Landing Page + Catálogo)">🚀 Híbrido Completo</button>
+                <button type="button" class="q-chip" data-val="Quero sua recomendação">💡 Quero recomendação</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="quote-right">
+            <div class="quote-summary-card">
+              <span class="qs-kicker">SUA CONSULTORIA GRATUITA</span>
+              <div class="qs-preview">
+                <p><strong>Segmento:</strong> <span id="previewSeg">Barbearia / Estética</span></p>
+                <p><strong>Solução:</strong> <span id="previewGoal">Landing Page Profissional</span></p>
+              </div>
+              <p class="qs-note">
+                Respondo rápido! Posso analisar o Instagram/Google atual da sua empresa e sugerir a melhor estrutura sem compromisso.
+              </p>
+              <button type="button" id="sendQuoteBtn" class="btn btn-whatsapp btn-lg btn-block">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                <span>Solicitar Proposta no WhatsApp</span>
+              </button>
+              <div class="direct-contacts">
+                <a href="mailto:juliocesarduarte2021@gmail.com">✉️ juliocesarduarte2021@gmail.com</a>
+                <span>📞 (84) 99704-9356</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="brand">
+          <span class="brand-monogram">JC</span>
+          <div class="brand-meta">
+            <strong>Júlio César Duarte de Moura</strong>
+            <span>Desenvolvedor Web · ADS IFRN Central Natal</span>
+          </div>
+        </div>
+        <p>
+          Ajudando pequenas empresas de Natal/RN e de todo o Brasil a venderem todos os dias com páginas profissionais, rápidas e focadas em conversão.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Projetos em Destaque</h4>
+        <ul>
+          <li><a href="https://juliocesar2802.github.io/Barbearia_Witts/" target="_blank" rel="noopener noreferrer">Barbearia Witt’s (Ao Vivo ↗)</a></li>
+          <li><a href="https://juliocesar2802.github.io/Acai_Prime/" target="_blank" rel="noopener noreferrer">Açaí Prime Ponta Negra (Ao Vivo ↗)</a></li>
+          <li><a href="https://github.com/julioCesar2802" target="_blank" rel="noopener noreferrer">Todos os Repositórios no GitHub ↗</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>Contato Direto</h4>
+        <ul>
+          <li><a href="https://wa.me/5584997049356" target="_blank" rel="noopener noreferrer">WhatsApp: (84) 99704-9356</a></li>
+          <li><a href="mailto:juliocesarduarte2021@gmail.com">juliocesarduarte2021@gmail.com</a></li>
+          <li>Natal, Rio Grande do Norte — Brasil</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span id="year">2027</span> Júlio César Duarte. Todos os direitos reservados.</p>
+      <a href="https://github.com/julioCesar2802" target="_blank" rel="noopener noreferrer">github.com/julioCesar2802</a>
+    </div>
+  </footer>
+
+  <!-- MOBILE FLOATING CTA -->
+  <div class="mobile-sticky">
+    <a href="#projetos" class="btn btn-outline btn-sm">Ver Projetos</a>
+    <a
+      href="https://wa.me/5584997049356?text=Ol%C3%A1%20J%C3%BAlio!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20um%20or%C3%A7amento."
+      target="_blank"
+      rel="noopener noreferrer"
+      class="btn btn-whatsapp btn-sm"
+    >
+      Orçamento WhatsApp
+    </a>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
